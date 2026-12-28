@@ -1,0 +1,22 @@
+name: rankium
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: analytics
+  tags:
+    - analytics
+    - search
+    - marketing
+    - remote
+about:
+  title: Rankium
+  description: Compare website traffic, search performance, AI referrals and conversions across connected websites
+  icon: https://raw.githubusercontent.com/godimittry90/rankium-cursor-plugin/main/rankium.png
+remote:
+  transport_type: streamable-http
+  url: https://rankium.io/mcp
+oauth:
+  - provider: rankium
+    secret: rankium.personal_access_token
+    env: RANKIUM_PERSONAL_ACCESS_TOKEN
